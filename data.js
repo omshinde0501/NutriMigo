@@ -7,6 +7,43 @@ Jowar bhakri|1 piece|120|3.5|25|1|3
 Bajra bhakri|1 piece|130|4|24|2|4
 Plain paratha|1 piece|200|4|28|8|3
 Poha|1 plate|250|5|45|6|2
+Milk coffee|1 cup|90|3|12|3|0
+Black coffee|1 cup|5|0.3|0|0|0
+Filter coffee|1 cup|100|3|13|4|0
+Cold coffee|1 glass|220|7|32|7|0
+Black tea|1 cup|2|0|0.5|0|0
+Green tea|1 cup|2|0|0|0|0
+Lemon water with sugar|1 glass|60|0|16|0|0
+Sugarcane juice|1 glass|180|0.5|45|0|0
+Orange juice|1 glass|110|2|26|0.5|0.5
+Mango lassi|1 glass|240|7|42|5|1
+Banana milkshake|1 glass|250|8|40|7|2
+Mango|1 medium|200|3|50|1|5
+Orange|1 medium|60|1|15|0|3
+Papaya|1 bowl|60|1|15|0|2.5
+Watermelon|1 bowl|45|1|11|0|0.6
+Grapes|1 bowl|100|1|27|0|1.4
+Pomegranate|1 bowl|125|2.5|28|1.5|6
+Dates|3 pieces|70|0.5|18|0|2
+Cashews|10 pieces|90|3|5|7|0.5
+Walnuts|4 halves|52|1.2|1|5|0.5
+Cornflakes with milk|1 bowl|220|8|35|5|1
+Instant noodles|1 pack|310|7|44|12|2
+Butter|1 tsp|36|0|0|4|0
+Ghee|1 tsp|45|0|0|5|0
+Sugar|1 tsp|16|0|4|0|0
+Jaggery|1 tsp|20|0|5|0|0
+Honey|1 tbsp|64|0|17|0|0
+Cheese slice|1 slice|60|4|1|5|0
+Peanut butter|1 tbsp|95|4|3|8|1
+Boiled corn|1 piece|100|3|22|1.5|2.5
+French fries|1 plate|310|3.5|41|15|4
+Pizza|1 slice|270|11|33|10|2
+Veg burger|1 piece|350|10|45|14|4
+Potato chips|30 g|160|2|15|10|1
+Chocolate|1 small bar|210|3|24|12|2
+Ice cream|1 scoop|140|2.5|16|7|0.5
+Cake|1 slice|260|3|36|12|1
 Upma|1 bowl|230|6|35|7|3
 Idli|2 pieces|120|4|24|0.5|1.5
 Plain dosa|1 medium|170|4|29|4|1.5
