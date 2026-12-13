@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NutriMigo: your personal nutrition buddy</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>NutriMigo</h1>
+  <nav>
+    <button data-tab="dashboard">Dashboard</button>
+    <button data-tab="intake">Food intake</button>
+    <button data-tab="analysis">Analysis</button>
+    <button data-tab="swaps">Alternatives</button>
+    <button data-tab="activity">Activity</button>
+  </nav>
+</header>
+<main>
+  <section id="dashboard">
+    <div class="hero">
+      <div>
+        <h2>What’s on your plate today?</h2>
+        <p id="insight"></p>
+        <button class="cta" data-tab="intake">Add food</button>
+      </div>
+      <div id="thali"><div><strong id="kcal">0</strong><span>kcal approx.</span></div></div>
+    </div>
+    <div id="cards" class="grid"></div>
+    <h3>Today’s meals</h3>
+    <div id="summary" class="grid"></div>
+  </section>
+
+  <section id="intake" hidden>
+    <h2>Log a food</h2>
+    <form id="form" class="panel">
+      <label>Meal<select id="meal"><option>Breakfast</option><option>Lunch</option><option>Snacks</option><option>Dinner</option></select></label>
+      <label>Search<input id="search" type="search" placeholder="Try paneer"></label>
+      <label>Food<select id="food" required></select></label>
+      <label>Servings<input id="qty" type="number" min="0.25" max="20" step="0.25" value="1" required></label>
+      <button class="cta">Add to log</button>
+      <p id="preview"></p>
+    </form>
+    <ul id="log"></ul>
+  </section>
+
+  <section id="analysis" hidden>
+    <h2>Nutrition analysis</h2>
+    <div class="panel" id="bars"></div>
+    <div class="panel table"><table id="table"></table></div>
+  </section>
+
+  <section id="swaps" hidden>
+    <h2>Food alternatives</h2>
+    <p>Choices to consider, not medical advice.</p>
+    <div id="swapList" class="grid"></div>
+  </section>
+
+  <section id="activity" hidden>
+    <h2>Activity ideas</h2>
+    <label class="goal">My goal<select id="goal"><option value="active">Stay active</option><option value="strength">Build strength</option><option value="relax">Relax and stretch</option></select></label>
+    <div id="ideas" class="grid"></div>
+    <p>Optional ideas for overall wellbeing. Exercise does not cancel out any food or nutrient.</p>
+  </section>
+</main>
+<footer>An educational project. Food values are approximate and vary with recipe, brand and portion.</footer>
+<script src="data.js"></script>
+<script src="intake.js"></script>
+<script src="dashboard.js"></script>
+<script src="suggest.js"></script>
+</body>
+</html>
